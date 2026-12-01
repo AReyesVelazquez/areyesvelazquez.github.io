@@ -3,46 +3,210 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abraham Reyes-Velázquez</title>
+  <title>Your Name</title>
   <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --link: #0b6c7a;
+      --border: #e0e0e0;
+      --card-bg: #f8f8f8;
+      --max-width: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      padding: 2rem 1rem;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      max-width: 700px;
-      margin: 4rem auto;
-      padding: 0 1rem;
+      background: var(--bg);
+      color: var(--text);
       line-height: 1.6;
     }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    header {
+      max-width: var(--max-width);
+      margin: 0 auto 2rem auto;
+    }
+
+    h1 {
+      margin-bottom: 0.25rem;
+      font-size: 1.9rem;
+      font-weight: 650;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.25rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+
     a {
-      color: #0b6c7a;
+      color: var(--link);
       text-decoration: none;
     }
+
     a:hover {
       text-decoration: underline;
     }
-    .card {
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 1rem 1.5rem;
-      margin: 1rem 0;
-      background: #fafafa;
+
+    ul {
+      padding-left: 1.2rem;
     }
-    h1 {
-      font-weight: 600;
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+
+    .card p {
+      margin: 0.25rem 0;
+    }
+
+    footer {
+      max-width: var(--max-width);
+      margin: 3rem auto 0 auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
-  <h1>Abraham Reyes-Velázquez</h1>
+  <header>
+    <h1>Your Name</h1>
+    <p class="subtitle">
+      PhD Candidate / Researcher · Institution
+    </p>
+  </header>
 
-  <div class="card">
-    <strong>Software</strong><br>
-    <a href="https://areyesvelazquez.github.io/crnsim/">CRNSim: a unified tool for chemical reaction networks</a>
-  </div>
+  <main>
+    <section>
+      <h2>About</h2>
+      <p>
+        I am a researcher working on chemical reaction networks,
+        stochastic dynamics, and data-driven model discovery. My work
+        combines mathematical operator methods with numerical simulation
+        and machine learning.
+      </p>
+    </section>
 
-  <div class="card">
-    <strong>Preprints</strong><br>
-    <a href="https://arxiv.org/abs/YOUR_ARXIV_ID_1">Your first arXiv paper</a><br>
-    <a href="https://arxiv.org/abs/YOUR_ARXIV_ID_2">Your second arXiv paper</a>
-  </div>
+    <section>
+      <h2>Research interests</h2>
+      <ul>
+        <li>Chemical reaction networks and stochastic processes</li>
+        <li>Fock-lattice cellular automata</li>
+        <li>Data-driven discovery of reaction mechanisms</li>
+        <li>Moment hierarchies and closures</li>
+        <li>Spectral methods for reaction operators</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Software</h2>
+
+      <div class="card">
+        <p><strong>CRNSim</strong></p>
+        <p>
+          A unified Python tool for simulating and analysing chemical
+          reaction networks.
+        </p>
+        <p>
+          <a href="https://areyesvelazquez.github.io/crnsim/" target="_blank" rel="noopener">
+            Documentation
+          </a>
+          ·
+          <a href="https://github.com/areyesvelazquez/crnsim" target="_blank" rel="noopener">
+            GitHub repository
+          </a>
+        </p>
+      </div>
+
+      <!-- Add more software cards as needed -->
+    </section>
+
+    <section>
+      <h2>Preprints and publications</h2>
+      <ul>
+        <li>
+          <a href="https://arxiv.org/abs/YOUR_ARXIV_ID_1" target="_blank" rel="noopener">
+            Title of your first paper
+          </a>
+          , arXiv:YOUR_ARXIV_ID_1
+        </li>
+
+        <li>
+          <a href="https://arxiv.org/abs/YOUR_ARXIV_ID_2" target="_blank" rel="noopener">
+            Title of your second paper
+          </a>
+          , arXiv:YOUR_ARXIV_ID_2
+        </li>
+
+        <li>
+          <a href="https://arxiv.org/abs/YOUR_ARXIV_ID_3" target="_blank" rel="noopener">
+            Title of your third paper
+          </a>
+          , arXiv:YOUR_ARXIV_ID_3
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Other links</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/areyesvelazquez" target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://orcid.org/YOUR_ORCID_ID" target="_blank" rel="noopener">
+            ORCID
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © Your Name · Last updated
+    <span id="year"></span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
